@@ -46,3 +46,5 @@ jobs:
           path: |
             **/*.log
             main.py
+
+            print("hello world")
